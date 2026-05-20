@@ -1,0 +1,30 @@
+name: expense_tracker
+description: 日常消费统计 App
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.4.0
+  shared_preferences: ^2.2.2
+  provider: ^6.1.1
+  intl: ^0.19.0
+  flutter_screenutil: ^5.9.0
+  cupertino_icons: ^1.0.6
+  fl_chart: ^0.66.0
+  geolocator: ^11.0.0
+  geocoding: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
